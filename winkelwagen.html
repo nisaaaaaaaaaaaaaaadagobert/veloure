@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Winkelwagen - Veloure</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+        <div class="nav-container">
+            <a href="index.html" class="logo-link">
+                <img src="images/veloure.png" alt="Veloure Logo" class="logo">
+            </a>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="webshop.html">Webshop</a></li>
+                    <li><a href="over-ons.html">Over Ons</a></li>
+                    <li><a href="gallerij.html">Galerij</a></li>
+                    <li><a href="voorwaarden.html">algemene voorwaarden</a></li>
+                    <li><a href="social-content.html">Social links</a></li>
+                    <li><a href="doelgroep-concurrenten.html">Doelgroep</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="winkelwagen.html">Winkelwagen</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+          <section class="hero">
+    <div class="hero-overlay"></div>
+    <img src="images/hero12.png" alt="Veloure beauty banner" class="hero-image">
+    <div class="hero-content">
+      <h1>Winkelwagen</h1>
+      <p class="hero-subtitle">Je hebt 3 producten in je winkelwagen</p>
+    </div>
+  </section>
+
+
+    <main class="cart-content">
+        <div class="container">
+            
+            <div class="cart-layout">
+                
+               
+                <div class="cart-items">
+                    
+                    <div class="cart-item">
+                        <div class="item-image">
+                            <img src="images/facedrop.webp" alt="Luxe Foundation">
+                        </div>
+                        <div class="item-details">
+                            <h3>Face drop</h3>
+                            <p class="item-description">Getinte fluide foundation met lichte tot medium,
+opbouwbare dekking. Hydrateert, egaliseert en geeft een
+natuurlijke glow. Makkelijk aan te brengen en geschikt voor
+alle huidtinten en huidtypes.</p>
+                            <div class="item-controls">
+                                <div class="quantity-selector">
+                                    <button class="qty-btn minus" onclick="updateQuantity(1, -1)">−</button>
+                                    <input type="number" value="1" min="1" class="qty-input" id="qty-1" readonly>
+                                    <button class="qty-btn plus" onclick="updateQuantity(1, 1)">+</button>
+                                </div>
+                                <button class="remove-btn" onclick="removeItem(1)">🗑️ Verwijderen</button>
+                            </div>
+                        </div>
+                        <div class="item-price">
+                            <span class="price-label">Prijs per stuk:</span>
+                            <span class="price-amount">€34,95</span>
+                            <span class="total-label">Totaal:</span>
+                            <span class="total-amount" id="total-1">€34,95</span>
+                        </div>
+                    </div>
+
+                    <div class="cart-item">
+                        <div class="item-image">
+                            <img src="images/mascara.webp" alt="Eyeshadow Palette">
+                        </div>
+                        <div class="item-details">
+                            <h3>DIORSHOW MASCARA</h3>
+                            <p class="item-description">Transfer-proof mascara met 24 uur houdbaarheid. Geeft wimper-voor-wimper
+gedefinieerd, opbouwbaar volume. Verrijkt met korenbloemextract en geschikt voor
+gevoelige ogen.</p>
+                            <div class="item-controls">
+                                <div class="quantity-selector">
+                                    <button class="qty-btn minus" onclick="updateQuantity(2, -1)">−</button>
+                                    <input type="number" value="1" min="1" class="qty-input" id="qty-2" readonly>
+                                    <button class="qty-btn plus" onclick="updateQuantity(2, 1)">+</button>
+                                </div>
+                                <button class="remove-btn" onclick="removeItem(2)">🗑️ Verwijderen</button>
+                            </div>
+                        </div>
+                        <div class="item-price">
+                            <span class="price-label">Prijs per stuk:</span>
+                            <span class="price-amount">€39,95</span>
+                            <span class="total-label">Totaal:</span>
+                            <span class="total-amount" id="total-2">€39,95</span>
+                        </div>
+                    </div>
+
+                    <div class="cart-item">
+                        <div class="item-image">
+                            <img src="images/silymatte.webp" alt="Velvet Lipstick">
+                        </div>
+                        <div class="item-details">
+                            <h3>M·A·CXIMAL SILKY MATTE</h3>
+                            <p class="item-description">Beschrijving: Volledig dekkende matte lippenstift met intense kleur en 12 uur houdbaarheid.
+Verzorgt en hydrateert de lippen voor een comfortabel, voller ogend resultaat met een luxe
+finish.</p>
+                            <div class="item-controls">
+                                <div class="quantity-selector">
+                                    <button class="qty-btn minus" onclick="updateQuantity(3, -1)">−</button>
+                                    <input type="number" value="2" min="1" class="qty-input" id="qty-3" readonly>
+                                    <button class="qty-btn plus" onclick="updateQuantity(3, 1)">+</button>
+                                </div>
+                                <button class="remove-btn" onclick="removeItem(3)">🗑️ Verwijderen</button>
+                            </div>
+                        </div>
+                        <div class="item-price">
+                            <span class="price-label">Prijs per stuk:</span>
+                            <span class="price-amount">€21,95</span>
+                            <span class="total-label">Totaal:</span>
+                            <span class="total-amount" id="total-3">€43,90</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- CART SUMMARY -->
+                <div class="cart-summary">
+                    <h2>Bestelsamenvatting</h2>
+                    
+                    <div class="summary-row">
+                        <span>Subtotaal:</span>
+                        <span id="subtotal">€118,80</span>
+                    </div>
+                    
+                    <div class="summary-row">
+                        <span>Verzendkosten:</span>
+                        <span id="shipping">€4,95</span>
+                    </div>
+                    
+                    <div class="summary-row discount-row">
+                        <span>💚 Gratis verzending vanaf €150</span>
+                    </div>
+                    
+                    <div class="summary-divider"></div>
+                    
+                    <div class="summary-row total-row">
+                        <span>Totaal (incl. BTW):</span>
+                        <span id="grand-total">€123,75</span>
+                    </div>
+                    
+                    <button class="btn btn-primary checkout-btn">Afrekenen</button>
+                    
+                    <a href="webshop.html" class="continue-shopping">← Verder winkelen</a>
+                    
+                    <div class="trust-badges">
+                        <div class="trust-item">
+                            <span class="trust-icon">✓</span>
+                            <span>Veilig betalen</span>
+                        </div>
+                        <div class="trust-item">
+                            <span class="trust-icon">🚚</span>
+                            <span>Gratis vanaf €150</span>
+                        </div>
+                        <div class="trust-item">
+                            <span class="trust-icon">↩️</span>
+                            <span>14 dagen retour</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <section class="cross-sell">
+                <h2>Misschien vind je dit ook leuk</h2>
+                <div class="cross-sell-grid">
+                    
+                    <div class="cross-sell-item">
+                        <img src="images/blush2.webp" alt="Setting Powder">
+                        <h4>Setting Powder</h4>
+                        <span class="cross-price">€19,95</span>
+                        <button class="btn btn-secondary btn-small">Toevoegen</button>
+                    </div>
+                    
+                    <div class="cross-sell-item">
+                        <img src="images/luxemascara.webp" alt="Volume Mascara">
+                        <h4>Volume Mascara</h4>
+                        <span class="cross-price">€17,95</span>
+                        <button class="btn btn-secondary btn-small">Toevoegen</button>
+                    </div>
+                    
+                    <div class="cross-sell-item">
+                        <img src="images/silymatte.webp" alt="Lipgloss Shine">
+                        <h4>Lipgloss Shine</h4>
+                        <span class="cross-price">€16,95</span>
+                        <button class="btn btn-secondary btn-small">Toevoegen</button>
+                    </div>
+
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+ 
+    <footer>
+        <div class="footer-container">
+            <div class="footer-info">
+                <h3>Contact</h3>
+                <p>Veloure Beauty</p>
+                <p>Wijnhaven 107</p>
+                <p>3011 WN Rotterdam</p>
+                <p>Email: <a href="mailto:info@veloure.nl">info@veloure.nl</a></p>
+                <p>Tel: <a href="tel:0102345678">010 234 56 78</a></p>
+            </div>
+            
+            <div class="footer-links">
+                <h3>Navigatie</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="webshop.html">Webshop</a></li>
+                    <li><a href="over-ons.html">Over Ons</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="algemene-voorwaarden.html">Algemene Voorwaarden</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-social">
+                <h3>Volg Ons</h3>
+                <div class="social-links">
+                    <a href="https://instagram.com/veloure" target="_blank">📷</a>
+                    <a href="https://tiktok.com/@veloure" target="_blank">🎵</a>
+                    <a href="https://facebook.com/veloure" target="_blank">📘</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 Veloure Beauty. Alle rechten voorbehouden.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
